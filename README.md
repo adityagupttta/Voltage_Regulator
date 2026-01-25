@@ -1,57 +1,49 @@
-# Voltage Regulator (5V DC Power Supply)
+# Programmable Voltage Regulator (Embedded C Based)
 
 ## Overview
-This project implements a **basic voltage regulator circuit** that converts **220V AC mains supply into a regulated 5V DC output**. The output can be used for **mobile phone charging (prototype)** and as a **power source for low-voltage electronic circuits** such as ICs, microcontrollers, and breadboard projects.
+This project implements a **programmable voltage regulator system** where the output voltage is **automatically stepped up or stepped down based on the input voltage**. The control logic is written in **Embedded C**, making the system responsive and adaptable to changing input conditions.
 
-The project focuses on applying **fundamental analog electronics concepts** in a simple and practical manner.
+The system uses **relays** as switching elements to select appropriate voltage levels, ensuring a stable and safe output.
 
 ---
 
 ## Objective
-- Convert high-voltage AC to low-voltage DC  
-- Understand **rectification, filtration, and voltage regulation**
-- Design a stable **5V regulated power supply**
-- Build a useful real-life electronics prototype
+- Monitor input voltage using a microcontroller  
+- Implement voltage control logic using **Embedded C programming**
+- Automatically **step up or step down voltage** based on predefined thresholds
+- Use **relays** for voltage level switching
 
 ---
 
-## Circuit Description
-The circuit consists of four main stages:
-1. **Step-Down Transformer** – Reduces 220V AC to low-voltage AC  
-2. **Bridge Rectifier** – Converts AC to pulsating DC  
-3. **Filter Capacitor** – Reduces ripple in the DC output  
-4. **7805 Voltage Regulator** – Provides a constant 5V DC output  
+## Working Principle
+- The input voltage is continuously monitored by the microcontroller  
+- Embedded C code compares the input voltage with preset reference values  
+- Based on the comparison:
+  - Relays are triggered to **step down or step up** the voltage  
+- This ensures stable output even during input voltage fluctuations  
 
 ---
 
-## Components Used
-- 9-0-9V Step-Down Transformer  
-- PN Junction Diodes (×4)  
-- Capacitor (1000 µF)  
-- 7805 Voltage Regulator IC  
-- Breadboard and Connecting Wires  
-
----
-
-## Output
-- **Output Voltage:** 5V DC  
-- **Maximum Current:** ~1A  
+## Key Components
+- Microcontroller (Embedded C programmed)  
+- Relay Module  
+- Voltage Regulator / Transformer  
+- Power Supply Components  
 
 ---
 
 ## Applications
-- Mobile phone charger (educational prototype)  
-- Power supply for digital and analog circuits  
-- Breadboard and lab experiments  
+- Automatic voltage stabilizers  
+- Protection of sensitive electronic devices  
+- Embedded power management systems  
 
 ---
 
 ## Documentation
-For **detailed theory, circuit diagrams, calculations, and implementation**, refer to:  
-📄 **`project_report.pdf`**
+For **detailed explanation, control logic, flowcharts, and circuit diagrams**, refer to:  
+📊 **`projectMicroprocessor_vr.pptx`**
 
 ---
 
 ## Author
-**Aditya Gupta**  
-Electronics & Communication Engineering
+**Aditya Gupta**
